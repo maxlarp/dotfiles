@@ -1,0 +1,114 @@
+* {
+    /* Added emoji font fallback so emojis render cleanly alongside monospace text */
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #0d0d0d; /* Deeper, darker background */
+    color: #e5e5e5;
+    border-bottom: 2px solid #eab308; /* Yellow line along the bottom of the top bar */
+}
+
+/* Workspaces */
+#workspaces button {
+    padding: 0 10px;
+    background-color: #0d0d0d;
+    color: #8c8c8c;
+    border-right: 1px solid #1f1f1f;
+}
+
+#workspaces button:hover {
+    background: #1f1f1f; /* Subtle dark gray hover instead of GTK white */
+    color: #e5e5e5;
+    border-color: #1f1f1f;
+    box-shadow: inherit; /* Removes GTK's default white inner glow */
+    text-shadow: inherit; /* Removes GTK's default text shadow */
+}
+
+#workspaces button.focused {
+    background-color: #eab308; /* Solid yellow highlight for active workspace */
+    color: #0a0a0a;
+    font-weight: bold;
+}
+
+#workspaces button.urgent {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+/* Sway Mode (e.g., Resize) */
+#mode {
+    background-color: #ca8a04;
+    color: #0a0a0a;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+#scratchpad {
+    background-color: #1a1a1a;
+    color: #eab308;
+    padding: 0 6px;
+}
+
+/* Active Window Title */
+#window {
+    color: #d4d4d4;
+    font-weight: normal;
+}
+
+/* Right-hand Status Modules */
+#tray,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#battery,
+#clock {
+    padding: 0 12px;
+}
+
+#tray {
+    color: #cbd5e1;
+}
+
+#pulseaudio {
+    color: #38bdf8;
+}
+
+#network {
+    color: #4ade80;
+}
+
+#cpu {
+    color: #f97316;
+}
+
+#memory {
+    color: #c084fc;
+}
+
+#battery {
+    color: #2dd4bf;
+}
+
+#clock {
+    color: #facc15;
+    font-weight: bold;
+}
+
+#pulseaudio.muted,
+#network.disconnected {
+    color: #666666;
+}
+
+#battery.warning {
+    color: #eab308;
+}
+
+#battery.critical:not(.charging) {
+    background-color: #dc2626;
+    color: #ffffff;
+}
